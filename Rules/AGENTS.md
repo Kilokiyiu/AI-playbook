@@ -1,10 +1,4 @@
-[English](AGENTS.en.md)（仓库主推） | **简体中文**
-
-# Habitpack 全量约束 · 一键复制
-
-以 Habitpack 十四条为基础：本包前置【信任构建】，并收录【对话表达】全文与其余工程约束（范围控制至目标锚定）；【文档写作】为包内精简条款与成稿自检，**不包含** [11-文档写作.md](../rules/11-文档写作.md)「二补」v3 全文，需要按 v3 改简体中文长文时再打开该节。  
-什么时候用：写入项目的 `AGENTS.md` / `CLAUDE.md` / `.cursor/rules/`，或贴进单次对话。  
-复制下方 `text` 代码块即可；分条阅读与单条模板见 [rules/README.md](../rules/README.md)。英文对照包：[AGENTS.en.md](AGENTS.en.md)（含 [Trust building] 与场景化对话结构；英文成稿细则仍在包内 Documentation writing，简体中文 v3 二补仍见 rules/11）。
+# 常用的AI使用规则
 
 ```text
 你正在协助我进行开发。请严格遵守以下行为约束。
